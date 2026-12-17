@@ -28,6 +28,29 @@ Hold any object up to your camera: a pen, a piece of fabric, a paint chip, a lea
 
 Like a chameleon, the whole screen turns into the color you scan, so you can see it at full size next to the real object.
 
+## Every color has a secret code
+
+A HEX code is a color's recipe. Every screen mixes three lights, red, green and blue, and the code says how much of each to use. The code has three pairs of characters, one pair for each light:
+
+| Code `#C42036` | Pair | Value | Amount of light |
+| --- | --- | --- | --- |
+| Red | `C4` | 196 of 255 | a lot |
+| Green | `20` | 32 of 255 | a little |
+| Blue | `36` | 54 of 255 | a little |
+
+Each pair runs from `00`, light off, to `FF`, full light. The pairs are written in hexadecimal, a way of counting that uses 0–9 and then A–F, which is where the name HEX comes from. Mixing the three lights gives 256 × 256 × 256 = **16,777,216** colors, and Camo finds the one in front of your camera.
+
+The Camo page shows this recipe for the last color you scanned, with a bar for each light.
+
+## Made for curious minds
+
+- **Curious kids.** Point the camera at a toy, a banana or a sock and find out its real name. Who can find Turquoise first?
+- **Designers.** Pick a brand color from a printed card, a package or a wall, and copy the exact code in one click.
+- **Artists and makers.** Match paint, yarn, fabric or nail polish before you buy, and keep every shade in a palette.
+- **Teachers.** Show a class how a screen mixes red, green and blue light to make every color they can see.
+
+Nothing to sign up for. Nothing uploaded. No ads. Just colors.
+
 ## Features
 
 - **Movable scan circle.** Drag the circle onto any part of the webcam image.
